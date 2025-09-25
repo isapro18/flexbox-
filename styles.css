@@ -1,0 +1,167 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #a50303;
+  color: #fff;
+  padding: 1rem;
+}
+.nav__menu {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+}
+.nav__item {
+  cursor: pointer;
+}
+.nav__logo img{
+    height: 90px;
+}
+.product-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid #ddd;
+  padding: 1rem;
+  width: 20%;
+  padding-left: 30px;
+  justify-content: center;
+}
+.product-card__image {
+ position: contain;
+    width: 90%;
+}
+.product-card__desc {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+.product-card__btn {
+  padding: 0.5rem 1rem;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0;
+  justify-content: space-evenly;
+}
+.gallery__img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 300px;
+  margin: 1rem 0;
+  padding-left: 750px;
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+.contact-form__row {
+  display: flex;
+  gap: 1rem;
+}
+.contact-form__input {
+  flex: 1;
+  padding: 0.5rem;
+}
+.contact-form__btn {
+  align-self: flex-end;
+  padding: 0.5rem 1rem;
+  background: #28a745;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 2rem 0 1rem 0;
+}
+.section-header__icon {
+  font-size: 2rem;
+}
+.section-header__text {
+  margin: 0;
+  padding-left: 800px;
+}
+.task-list {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+  gap: 1rem;
+}
+.task-list__item {
+  background: #f8f9fa;
+  padding: 0.5rem 1rem;
+  border-radius: 3px;
+}
+/* 8. Footer */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  background: #222;
+  color: #fff;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+.footer__col {
+  flex: 1;
+  text-align: center;
+} 
+.pricing {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin: 2rem 0;
+}
+.pricing__card {
+  border: 1px solid #ddd;
+  padding: 1rem;
+  width: 150px;
+  text-align: center;
+  background: #f1f1f1;
+}
+.sidebar {
+  width: 100px;
+  margin: 2rem 0;
+}
+.sidebar__menu {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+.sidebar__item {
+  background: #eee;
+  padding: 0.75rem;
+  border-radius: 3px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.testimonial__avatar{
+    padding-left: 300px;
+}
+
+.testimonial__text{
+    font-style: italic;
+    margin-top: 0.5rem;
+    text-align: center;
+}
